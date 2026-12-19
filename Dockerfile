@@ -5,7 +5,7 @@
 # docker exec -it udc278 bash
 # docker stop udc278 && docker remove udc278
 
-ARG ruby_version=3.3.11
+ARG ruby_version=3.3.14
 ARG activerecord_version=7.1
 ARG bundler_version=4.0.9
 ARG debian_version=trixie
