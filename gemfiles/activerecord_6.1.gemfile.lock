@@ -1,7 +1,7 @@
 PATH
   remote: ..
   specs:
-    unreliable (0.10.0)
+    unreliable (1.0.2)
       activerecord (>= 5.2, < 9.0)
       railties (>= 5.2, < 9.0)
 
