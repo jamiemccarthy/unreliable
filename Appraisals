@@ -5,7 +5,8 @@
 # Dev dependencies live in the Gemfile (not the gemspec). Appraisal reads the root
 # Gemfile when generating gemfiles, so those deps appear in every generated gemfile
 # automatically. The sqlite3 pin in activerecord-5.2 overrides the root Gemfile version.
-# activerecord-8.0 and 8.1 also override sqlite3 because AR 8.0 requires >= 2.1 at runtime.
+# activerecord-8.0 and 8.1 override it with no version, because AR >= 8.0 needs sqlite3 >= 2.1
+# and checks that itself when the adapter loads.
 #
 # When editing this file, update gemfiles/*.gemfile manually (appraisal generate bakes
 # into the Docker image and can't write back to the host), then run `bundle lock` for
@@ -71,7 +72,7 @@ appraise "activerecord-8.0" do
   gem "trilogy"
   gem "activerecord-sqlserver-adapter"
   gem "tiny_tds"
-  gem "sqlite3", "~> 2.1" # AR 8.0 requires sqlite3 >= 2.1 at runtime
+  gem "sqlite3"
 end
 
 appraise "activerecord-8.1" do
@@ -79,4 +80,5 @@ appraise "activerecord-8.1" do
   gem "trilogy"
   gem "activerecord-sqlserver-adapter"
   gem "tiny_tds"
+  gem "sqlite3"
 end
