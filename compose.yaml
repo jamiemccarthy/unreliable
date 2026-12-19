@@ -1,6 +1,6 @@
 # To build for a version of ruby and active_record, run e.g.:
 
-# docker compose build --build-arg ruby_version=3.3.11 --build-arg activerecord_version=7.1 --build-arg debian_version=trixie
+# docker compose build --build-arg ruby_version=3.3.14 --build-arg activerecord_version=7.1 --build-arg debian_version=trixie
 # docker compose run --rm app bash
 # docker compose down
 
@@ -13,7 +13,7 @@ services:
     build:
       dockerfile: Dockerfile
       args:
-        - ruby_version=4.0.2
+        - ruby_version=4.0.10
         - activerecord_version=8.1
         - debian_version=trixie
         - bundler_version=4.0.9
