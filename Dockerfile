@@ -19,6 +19,13 @@ ARG debian_version
 
 ENV WORKDIR=/app
 WORKDIR ${WORKDIR}
+
+# The official images for Ruby <= 3.0 exist only on bullseye, which is past LTS.
+# Debian keeps its packages on archive.debian.org.
+RUN if [ "${debian_version}" = "bullseye" ]; then \
+    sed -i -E 's#http://(deb|security)\.debian\.org/#http://archive.debian.org/#' /etc/apt/sources.list; \
+  fi
+
 RUN apt update && \
   apt upgrade -qy && \
   apt install -qy default-mysql-client postgresql-client freetds-dev less vim && \
