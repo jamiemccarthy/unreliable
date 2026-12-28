@@ -33,6 +33,8 @@ RUN apt update && \
 
 ENV BUNDLE_GEMFILE="${WORKDIR}/gemfiles/activerecord_${activerecord_version}.gemfile"
 
+# Use this version of Bundler, not the one in the lockfile's BUNDLED WITH.
+ENV BUNDLER_VERSION="${bundler_version}"
 RUN gem install -v ${bundler_version} bundler
 ADD . ${WORKDIR}
 RUN bundle install

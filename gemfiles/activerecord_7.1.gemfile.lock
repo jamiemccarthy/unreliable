@@ -85,6 +85,7 @@ GEM
     loofah (2.25.1)
       crass (~> 1.0.2)
       nokogiri (>= 1.12.0)
+    mini_portile2 (2.8.9)
     minitest (6.0.3)
       drb (~> 2.0)
       prism (~> 1.5)
@@ -176,9 +177,8 @@ GEM
       rubocop-ast (>= 0.4.0)
     ruby-progressbar (1.13.0)
     securerandom (0.4.1)
-    sqlite3 (1.6.9-aarch64-linux)
-    sqlite3 (1.6.9-arm64-darwin)
-    sqlite3 (1.6.9-x86_64-linux)
+    sqlite3 (1.7.3)
+      mini_portile2 (~> 2.8.0)
     standard (1.32.0)
       language_server-protocol (~> 3.17.0.2)
       lint_roller (~> 1.0)
@@ -221,14 +221,14 @@ DEPENDENCIES
   activerecord (~> 7.1.0)
   activerecord-sqlserver-adapter
   appraisal (~> 2.4)
-  bundler (~> 2.1)
+  bundler (>= 2.1)
   combustion (~> 1.5)
   mysql2 (~> 0.5)
   ostruct
   pg (~> 1.5)
   rake (~> 13.0)
   rspec (~> 3.0)
-  sqlite3 (~> 1.6.9)
+  sqlite3 (~> 1.7)
   standard (~> 1.17)
   tiny_tds
   trilogy

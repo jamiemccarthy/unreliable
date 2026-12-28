@@ -230,7 +230,7 @@ DEPENDENCIES
   activerecord (~> 8.1.0)
   activerecord-sqlserver-adapter
   appraisal (~> 2.4)
-  bundler (~> 2.1)
+  bundler (>= 2.1)
   combustion (~> 1.5)
   mysql2 (~> 0.5)
   ostruct

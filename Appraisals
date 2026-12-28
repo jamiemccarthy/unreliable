@@ -25,11 +25,12 @@ appraise "activerecord-6.0" do
   gem "trilogy"
   gem "activerecord-sqlserver-adapter"
   gem "tiny_tds"
-  # Gems removed from Ruby's default/bundled set that ActiveSupport 6.x requires:
+  # Gems removed from Ruby's default/bundled set that Rails 6.x requires:
   gem "mutex_m"   # removed in Ruby 3.4
   gem "base64"    # removed in Ruby 3.4
   gem "benchmark" # removed in Ruby 4.0
   gem "logger"    # removed in Ruby 4.0
+  gem "tsort"     # removed in Ruby 4.1
 end
 
 appraise "activerecord-6.1" do
@@ -38,11 +39,12 @@ appraise "activerecord-6.1" do
   gem "trilogy"
   gem "activerecord-sqlserver-adapter"
   gem "tiny_tds"
-  # Gems removed from Ruby's default/bundled set that ActiveSupport 6.x requires:
+  # Gems removed from Ruby's default/bundled set that Rails 6.x requires:
   gem "mutex_m"   # removed in Ruby 3.4
   gem "base64"    # removed in Ruby 3.4
   gem "benchmark" # removed in Ruby 4.0
   gem "logger"    # removed in Ruby 4.0
+  gem "tsort"     # removed in Ruby 4.1
 end
 
 appraise "activerecord-7.0" do
@@ -51,6 +53,8 @@ appraise "activerecord-7.0" do
   gem "trilogy"
   gem "activerecord-sqlserver-adapter"
   gem "tiny_tds"
+  # Gem removed from Ruby's default set that Railties 7.0 requires:
+  gem "tsort" # removed in Ruby 4.1
 end
 
 appraise "activerecord-7.1" do
