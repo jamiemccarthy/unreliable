@@ -13,10 +13,10 @@ services:
     build:
       dockerfile: Dockerfile
       args:
-        - ruby_version=4.0.10
+        - ruby_version=4.1.0
         - activerecord_version=8.1
         - debian_version=trixie
-        - bundler_version=4.0.9
+        - bundler_version=4.1.4
     depends_on:
       mysql:
         condition: service_healthy

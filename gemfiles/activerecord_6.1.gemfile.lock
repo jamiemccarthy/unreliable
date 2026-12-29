@@ -66,6 +66,7 @@ GEM
       crass (~> 1.0.2)
       nokogiri (>= 1.12.0)
     method_source (1.1.0)
+    mini_portile2 (2.8.9)
     minitest (6.0.3)
       drb (~> 2.0)
       prism (~> 1.5)
@@ -135,9 +136,8 @@ GEM
       rubocop (>= 1.7.0, < 2.0)
       rubocop-ast (>= 0.4.0)
     ruby-progressbar (1.13.0)
-    sqlite3 (1.6.9-aarch64-linux)
-    sqlite3 (1.6.9-arm64-darwin)
-    sqlite3 (1.6.9-x86_64-linux)
+    sqlite3 (1.7.3)
+      mini_portile2 (~> 2.8.0)
     standard (1.32.0)
       language_server-protocol (~> 3.17.0.2)
       lint_roller (~> 1.0)
@@ -160,6 +160,7 @@ GEM
     trilogy (2.12.3)
       bigdecimal
     trollop (2.9.10)
+    tsort (0.2.0)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
     unicode-display_width (2.5.0)
@@ -180,7 +181,7 @@ DEPENDENCIES
   appraisal (~> 2.4)
   base64
   benchmark
-  bundler (~> 2.1)
+  bundler (>= 2.1)
   combustion (~> 1.5)
   logger
   mutex_m
@@ -189,10 +190,11 @@ DEPENDENCIES
   pg (~> 1.5)
   rake (~> 13.0)
   rspec (~> 3.0)
-  sqlite3 (~> 1.6.9)
+  sqlite3 (~> 1.7)
   standard (~> 1.17)
   tiny_tds
   trilogy
+  tsort
   unreliable!
   yamllint (~> 0.0.9)
 

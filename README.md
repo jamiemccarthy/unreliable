@@ -95,7 +95,7 @@ But this error can occur at any granularity, in time or other data types.
 `unreliable` is tested on every valid combination of:
 
  * sqlite, postgresql, mysql2, trilogy, and sqlserver adapters
- * Ruby 2.6 through 4.0
+ * Ruby 2.6 through 4.1
  * Rails 5.2 through 8.1
 
 SQL Server tests run in CI (x86\_64) only; the SQL Server 2022 Docker image has no arm64 variant and is unstable under QEMU on Apple Silicon.
